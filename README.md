@@ -5,7 +5,7 @@
     Welcome to my personal GitHub profile!  
     Most of my active contributions happen on my organization’s GitHub,  
     which you can find here:  
-    👉 <a href="https://github.com/sajjadali54/SajjadAli56">Org Profile</a>
+    👉 <a href="https://github.com/sajjadali56">Org Profile</a>
   </p>
   <p>
     🚀 Building seamless digital experiences across Web, Mobile, and Desktop.  
