@@ -5,7 +5,7 @@
     I build modern web and backend systems with a practical focus on reliability, performance, and user experience.
   </p>
   <p>
-    Find my latest work at <a href="https://github.com/sajjadali56">my org profile</a> and explore what I’m shipping today.
+    Find my latest work at <a href="https://github.com/sajjadali56">sajjadali56</a> and explore what I’m shipping today.
   </p>
 </div>
 
@@ -41,12 +41,4 @@ Python · JavaScript · Node.js · FastAPI · React · Next.js · PostgreSQL · 
   <a href="https://imsajjadali.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-00C7B7?style=for-the-badge&logo=netlify&logoColor=white"/></a>
   <a href="https://www.linkedin.com/in/sajjad-ali-b428b6198"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="https://dev.to/sajjadali54"><img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white"/></a>
-</div>
-
-## 🔥 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=SajjadAli54&show_icons=true&theme=blue-green&count_private=true" alt="GitHub Stats" width="33%" height="200px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SajjadAli54&theme=blue-green&langs_count=8&layout=compact" alt="Top Languages" width="33%" height="200px"/>
-  <!-- <img src="http://github-readme-streak-stats.herokuapp.com?user=SajjadAli54&theme=blue-green" alt="GitHub Streak" width="33%" height="200px"/> -->
 </div>
