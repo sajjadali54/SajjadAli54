@@ -72,8 +72,8 @@ Most of my production work is confidential client software, so these link to wri
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SajjadAli54&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=0D1117&title_color=8DB2E0&icon_color=D6B56E&text_color=C9D3DF" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=SajjadAli54&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github&bg_color=FFFFFF&title_color=1F3A5F&icon_color=8C6B2C&text_color=334255" alt="GitHub stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=SajjadAli54&show_icons=true&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=8DB2E0&icon_color=D6B56E&text_color=C9D3DF" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=SajjadAli54&show_icons=true&hide_border=true&rank_icon=github&bg_color=FFFFFF&title_color=1F3A5F&icon_color=8C6B2C&text_color=334255" alt="GitHub stats" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=SajjadAli54&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=8DB2E0&text_color=C9D3DF" />
