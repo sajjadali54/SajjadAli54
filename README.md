@@ -76,8 +76,8 @@ Most of my production work is confidential client software, so these link to wri
     <img height="170" src="https://github-readme-stats.vercel.app/api?username=SajjadAli54&show_icons=true&hide_border=true&rank_icon=github&bg_color=FFFFFF&title_color=1F3A5F&icon_color=8C6B2C&text_color=334255" alt="GitHub stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=SajjadAli54&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=8DB2E0&text_color=C9D3DF" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SajjadAli54&layout=compact&hide_border=true&langs_count=8&bg_color=FFFFFF&title_color=1F3A5F&text_color=334255" alt="Top languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=SajjadAli54&layout=compact&hide_border=true&langs_count=6&hide=jupyter%20notebook,html,css,scss&size_weight=0.5&count_weight=0.5&bg_color=0D1117&title_color=8DB2E0&text_color=C9D3DF" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SajjadAli54&layout=compact&hide_border=true&langs_count=6&hide=jupyter%20notebook,html,css,scss&size_weight=0.5&count_weight=0.5&bg_color=FFFFFF&title_color=1F3A5F&text_color=334255" alt="Top languages" />
   </picture>
 </p>
 
